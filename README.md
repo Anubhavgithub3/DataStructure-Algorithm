@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Anubhavgithub3/DataStructure-Algorithm/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Anubhavgithub3/DataStructure-Algorithm/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Anubhavgithub3/DataStructure-Algorithm/tree/master/0485-max-consecutive-ones) |
+| [1920-build-array-from-permutation](https://github.com/Anubhavgithub3/DataStructure-Algorithm/tree/master/1920-build-array-from-permutation) |
 | [2965-find-missing-and-repeated-values](https://github.com/Anubhavgithub3/DataStructure-Algorithm/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -45,4 +46,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Anubhavgithub3/DataStructure-Algorithm/tree/master/0125-valid-palindrome) |
+## Simulation
+|  |
+| ------- |
+| [1920-build-array-from-permutation](https://github.com/Anubhavgithub3/DataStructure-Algorithm/tree/master/1920-build-array-from-permutation) |
 <!---LeetCode Topics End-->
